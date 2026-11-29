@@ -708,6 +708,7 @@
     },
     "status": "digested",
     "title": "Code for Change",
+    "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
     "url": "https://code-for-change-global.devpost.com/"
   },
   "devpost:31795": {
@@ -958,6 +959,34 @@
     "urgent_flagged_at": "2026-11-24T16:49:28+00:00",
     "url": "https://build-your-first-ai-app.devpost.com/"
   },
+  "devpost:31924": {
+    "deadline": "2027-01-31T06:30:00-05:00",
+    "digested_at": "2026-11-29T14:51:57+00:00",
+    "end_date": "2027-01-31",
+    "first_seen": "2026-11-29T14:51:57+00:00",
+    "score": 30.0,
+    "score_breakdown": {
+      "interests": [
+        20.0,
+        "matches AI/agents, Dev tools"
+      ],
+      "prize": [
+        0.0,
+        "prize ₹ 1,000 (not USD, not scored)"
+      ],
+      "registrations": [
+        5.0,
+        "16 registered"
+      ],
+      "time": [
+        5.0,
+        "63 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "HACKRISE'26",
+    "url": "https://hackrise-26.devpost.com/"
+  },
   "devpost:31960": {
     "deadline": "2026-12-02T02:45:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -984,6 +1013,7 @@
     },
     "status": "digested",
     "title": "ML Empowerment Build Challenge 4.0",
+    "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
     "url": "https://ml-build-challenge-4.devpost.com/"
   },
   "devpost:31972": {
@@ -1492,5 +1522,70 @@
     "status": "digested",
     "title": "Fanshawe Hacks",
     "url": "https://fanshawe-hacks.devpost.com/"
+  },
+  "devpost:32248": {
+    "deadline": "2026-12-05T02:45:00-05:00",
+    "end_date": "2026-12-05",
+    "first_seen": "2026-11-29T14:51:57+00:00",
+    "reason": "eligibility says \"high school students only\"",
+    "status": "dropped",
+    "title": "Artificiathon 2026",
+    "url": "https://artificiathon-2026.devpost.com/"
+  },
+  "devpost:32265": {
+    "deadline": "2026-12-18T03:00:00-05:00",
+    "digested_at": "2026-11-29T14:51:57+00:00",
+    "end_date": "2026-12-18",
+    "first_seen": "2026-11-29T14:51:57+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "41 registered"
+      ],
+      "time": [
+        15.0,
+        "19 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Innovate for Impact",
+    "url": "https://innovate-for-impact-32265.devpost.com/"
+  },
+  "devpost:32267": {
+    "deadline": "2026-12-31T17:00:00-05:00",
+    "digested_at": "2026-11-29T14:51:57+00:00",
+    "end_date": "2026-12-31",
+    "first_seen": "2026-11-29T14:51:57+00:00",
+    "score": 25.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches Dev tools"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "0 registered"
+      ],
+      "time": [
+        10.0,
+        "32 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Global Open source competition (Elite Coders Winter of Code)",
+    "url": "https://ecwoc.devpost.com/"
   }
 }
