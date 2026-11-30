@@ -1521,6 +1521,7 @@
     },
     "status": "digested",
     "title": "Fanshawe Hacks",
+    "urgent_flagged_at": "2026-11-30T17:59:06+00:00",
     "url": "https://fanshawe-hacks.devpost.com/"
   },
   "devpost:32248": {
@@ -1531,6 +1532,34 @@
     "status": "dropped",
     "title": "Artificiathon 2026",
     "url": "https://artificiathon-2026.devpost.com/"
+  },
+  "devpost:32261": {
+    "deadline": "2026-12-12T03:00:00-05:00",
+    "digested_at": "2026-11-30T17:59:06+00:00",
+    "end_date": "2026-12-12",
+    "first_seen": "2026-11-30T17:59:06+00:00",
+    "score": 30.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches Africa/social impact"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "67 registered"
+      ],
+      "time": [
+        15.0,
+        "12 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "STEM For Tomorrow",
+    "url": "https://stem-for-tomorrow.devpost.com/"
   },
   "devpost:32265": {
     "deadline": "2026-12-18T03:00:00-05:00",
