@@ -450,6 +450,7 @@
     },
     "status": "digested",
     "title": "Kiroween 2026",
+    "urgent_flagged_at": "2026-12-02T00:52:47+00:00",
     "url": "https://kiroween.devpost.com/"
   },
   "devpost:31682": {
@@ -539,6 +540,34 @@
     "urgent_flagged_at": "2026-11-28T14:52:29+00:00",
     "url": "https://305veteransnov2026.devpost.com/"
   },
+  "devpost:31734": {
+    "deadline": "2026-12-31T23:45:00-05:00",
+    "digested_at": "2026-12-02T00:52:47+00:00",
+    "end_date": "2027-01-01",
+    "first_seen": "2026-12-02T00:52:47+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "29 registered"
+      ],
+      "time": [
+        15.0,
+        "30 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+    "url": "https://305codefestdec2026.devpost.com/"
+  },
   "devpost:31737": {
     "deadline": "2026-11-25T13:15:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -594,6 +623,7 @@
     },
     "status": "digested",
     "title": "LaunchPad Hacks (Judges + Sponsors Needed)",
+    "urgent_flagged_at": "2026-12-02T00:52:47+00:00",
     "url": "https://launchpad-hacks.devpost.com/"
   },
   "devpost:31775": {
@@ -902,6 +932,34 @@
     "title": "Build with AI - Pico Space Program",
     "url": "https://pico-space-program.devpost.com/"
   },
+  "devpost:31893": {
+    "deadline": "2027-01-25T20:00:00-05:00",
+    "digested_at": "2026-12-02T00:52:47+00:00",
+    "end_date": "2027-01-26",
+    "first_seen": "2026-12-02T00:52:47+00:00",
+    "score": 42.9,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        17.9,
+        "$30,000 prize"
+      ],
+      "registrations": [
+        5.0,
+        "139 registered"
+      ],
+      "time": [
+        10.0,
+        "55 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Twilio Voice AI Hackathon",
+    "url": "https://twilio.devpost.com/"
+  },
   "devpost:31905": {
     "deadline": "2027-02-15T13:45:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -1183,6 +1241,7 @@
     },
     "status": "digested",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+    "urgent_flagged_at": "2026-12-02T00:52:47+00:00",
     "url": "https://ai-for-medicine.devpost.com/"
   },
   "devpost:32017": {
@@ -1495,6 +1554,34 @@
     "title": "Global Perceive Drawing Challenge",
     "url": "https://perceive-drawing-challenge.devpost.com/"
   },
+  "devpost:32231": {
+    "deadline": "2026-12-07T00:00:00-05:00",
+    "digested_at": "2026-12-02T00:52:47+00:00",
+    "end_date": "2026-12-07",
+    "first_seen": "2026-12-02T00:52:47+00:00",
+    "score": 37.7,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        16.7,
+        "$15,000 prize"
+      ],
+      "registrations": [
+        3.0,
+        "248 registered"
+      ],
+      "time": [
+        8.0,
+        "5 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Zyrelyx Global AI Hackathon",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/"
+  },
   "devpost:32246": {
     "deadline": "2026-12-03T00:00:00-05:00",
     "digested_at": "2026-11-26T16:10:02+00:00",
@@ -1616,5 +1703,33 @@
     "status": "digested",
     "title": "Global Open source competition (Elite Coders Winter of Code)",
     "url": "https://ecwoc.devpost.com/"
+  },
+  "devpost:32282": {
+    "deadline": "2026-12-28T15:00:00-05:00",
+    "digested_at": "2026-12-02T00:52:47+00:00",
+    "end_date": "2026-12-28",
+    "first_seen": "2026-12-02T00:52:47+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "1 registered"
+      ],
+      "time": [
+        15.0,
+        "26 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "UrbanForge: Engineering Tomorrow's Cities",
+    "url": "https://urbanforge.devpost.com/"
   }
 }
