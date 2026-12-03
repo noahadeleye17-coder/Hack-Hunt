@@ -1440,6 +1440,34 @@
     "title": "Learn AR with SPECS",
     "url": "https://learn-specs.devpost.com/"
   },
+  "devpost:32134": {
+    "deadline": "2026-12-08T17:00:00-05:00",
+    "digested_at": "2026-12-03T06:00:19+00:00",
+    "end_date": "2026-12-08",
+    "first_seen": "2026-12-03T06:00:19+00:00",
+    "score": 13.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "7 registered"
+      ],
+      "time": [
+        8.0,
+        "5 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Dev Winter of Creativity",
+    "url": "https://devwoc.devpost.com/"
+  },
   "devpost:32141": {
     "deadline": "2027-01-25T17:00:00-05:00",
     "digested_at": "2026-11-16T08:10:08+00:00",
