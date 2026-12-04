@@ -368,6 +368,34 @@
     "title": "Codegeist 2026: Build with context. Ship with confidence.",
     "url": "https://codegeist2026.devpost.com/"
   },
+  "devpost:31641": {
+    "deadline": "2027-02-12T12:30:00-05:00",
+    "digested_at": "2026-12-04T14:10:17+00:00",
+    "end_date": "2027-02-12",
+    "first_seen": "2026-12-04T14:10:17+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "2 registered"
+      ],
+      "time": [
+        5.0,
+        "70 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "AGENTRA 2K26",
+    "url": "https://agentra-2k26.devpost.com/"
+  },
   "devpost:31642": {
     "deadline": "2026-12-11T15:00:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -1100,6 +1128,7 @@
     },
     "status": "digested",
     "title": "SLAY HACKS",
+    "urgent_flagged_at": "2026-12-04T14:10:17+00:00",
     "url": "https://slayy-hacks.devpost.com/"
   },
   "devpost:31973": {
@@ -1128,6 +1157,7 @@
     },
     "status": "digested",
     "title": "Deck the Pixels",
+    "urgent_flagged_at": "2026-12-04T14:10:17+00:00",
     "url": "https://deckthepixels.devpost.com/"
   },
   "devpost:31974": {
@@ -1438,7 +1468,36 @@
     },
     "status": "digested",
     "title": "Learn AR with SPECS",
+    "urgent_flagged_at": "2026-12-04T14:10:17+00:00",
     "url": "https://learn-specs.devpost.com/"
+  },
+  "devpost:32093": {
+    "deadline": "2026-12-24T23:45:00-05:00",
+    "digested_at": "2026-12-04T14:10:17+00:00",
+    "end_date": "2026-12-25",
+    "first_seen": "2026-12-04T14:10:17+00:00",
+    "score": 30.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        5.0,
+        "198 registered"
+      ],
+      "time": [
+        15.0,
+        "21 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "FRONTIER//26",
+    "url": "https://frontier26.devpost.com/"
   },
   "devpost:32134": {
     "deadline": "2026-12-08T17:00:00-05:00",
@@ -1608,6 +1667,7 @@
     },
     "status": "digested",
     "title": "Zyrelyx Global AI Hackathon",
+    "urgent_flagged_at": "2026-12-04T14:10:17+00:00",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/"
   },
   "devpost:32246": {
