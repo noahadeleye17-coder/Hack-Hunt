@@ -226,6 +226,34 @@
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "url": "https://innovart2027.devpost.com/"
   },
+  "devpost:31297": {
+    "deadline": "2026-12-12T23:00:00-05:00",
+    "digested_at": "2026-12-06T14:59:26+00:00",
+    "end_date": "2026-12-13",
+    "first_seen": "2026-12-06T14:59:26+00:00",
+    "score": 28.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "no cash prize"
+      ],
+      "registrations": [
+        3.0,
+        "257 registered"
+      ],
+      "time": [
+        15.0,
+        "7 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "BUILD 4 ALL",
+    "url": "https://build4all.devpost.com/"
+  },
   "devpost:31480": {
     "deadline": "2026-12-18T17:00:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -450,6 +478,7 @@
     },
     "status": "digested",
     "title": "Reddit’s Game of the Day Hackathon",
+    "urgent_flagged_at": "2026-12-06T14:59:26+00:00",
     "url": "https://redditgameofday2026.devpost.com/"
   },
   "devpost:31667": {
@@ -1593,6 +1622,34 @@
     "title": "SMBP FinHack",
     "urgent_flagged_at": "2026-11-25T16:37:18+00:00",
     "url": "https://smbp-finhack.devpost.com/"
+  },
+  "devpost:32161": {
+    "deadline": "2026-12-20T17:00:00-05:00",
+    "digested_at": "2026-12-06T14:59:26+00:00",
+    "end_date": "2026-12-20",
+    "first_seen": "2026-12-06T14:59:26+00:00",
+    "score": 43.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        13.8,
+        "$2,830 prize"
+      ],
+      "registrations": [
+        5.0,
+        "69 registered"
+      ],
+      "time": [
+        15.0,
+        "14 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Hackstead: Winterfest",
+    "url": "https://hackstead.devpost.com/"
   },
   "devpost:32215": {
     "deadline": "2026-11-30T23:45:00-05:00",
