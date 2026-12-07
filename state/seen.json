@@ -891,6 +891,7 @@
     },
     "status": "digested",
     "title": "Green Shift Hacks",
+    "urgent_flagged_at": "2026-12-07T18:04:20+00:00",
     "url": "https://green-shift-hacks.devpost.com/"
   },
   "devpost:31798": {
@@ -1450,6 +1451,7 @@
     },
     "status": "digested",
     "title": "Peninsula Innovation Hackathon",
+    "urgent_flagged_at": "2026-12-07T18:04:20+00:00",
     "url": "https://peninsula-innovation-hackathon.devpost.com/"
   },
   "devpost:32072": {
@@ -1914,6 +1916,62 @@
     "status": "digested",
     "title": "AI for Humanity",
     "url": "https://ai-for-humanity.devpost.com/"
+  },
+  "devpost:32309": {
+    "deadline": "2027-01-06T13:15:00-05:00",
+    "digested_at": "2026-12-07T18:04:20+00:00",
+    "end_date": "2027-01-06",
+    "first_seen": "2026-12-07T18:04:20+00:00",
+    "score": 30.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "prize ₹ 35,000 (not USD, not scored)"
+      ],
+      "registrations": [
+        5.0,
+        "4 registered"
+      ],
+      "time": [
+        15.0,
+        "30 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Codeathon '27",
+    "url": "https://codeathon-27.devpost.com/"
+  },
+  "devpost:32318": {
+    "deadline": "2026-12-18T17:00:00-05:00",
+    "digested_at": "2026-12-07T18:04:20+00:00",
+    "end_date": "2026-12-18",
+    "first_seen": "2026-12-07T18:04:20+00:00",
+    "score": 26.2,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        6.2,
+        "$35 prize"
+      ],
+      "registrations": [
+        5.0,
+        "29 registered"
+      ],
+      "time": [
+        15.0,
+        "11 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Hack4Service: AcessHack",
+    "url": "https://hack4service-neurohack.devpost.com/"
   },
   "devpost:32334": {
     "deadline": "2026-12-26T15:00:00-05:00",
