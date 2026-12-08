@@ -340,6 +340,34 @@
     "urgent_flagged_at": "2026-11-19T15:00:38+00:00",
     "url": "https://kuk-virtual-hackathon.devpost.com/"
   },
+  "devpost:31552": {
+    "deadline": "2026-12-16T02:45:00-05:00",
+    "digested_at": "2026-12-08T17:31:15+00:00",
+    "end_date": "2026-12-16",
+    "first_seen": "2026-12-08T17:31:15+00:00",
+    "score": 44.7,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        18.7,
+        "$46,000 prize"
+      ],
+      "registrations": [
+        1.0,
+        "2,797 registered"
+      ],
+      "time": [
+        15.0,
+        "8 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "url": "https://ugreenhackathon.devpost.com/"
+  },
   "devpost:31571": {
     "deadline": "2027-01-12T14:00:00-05:00",
     "digested_at": "2026-11-18T14:55:42+00:00",
@@ -450,6 +478,7 @@
     },
     "status": "digested",
     "title": "AWS MSP AI Hackathon",
+    "urgent_flagged_at": "2026-12-08T17:31:15+00:00",
     "url": "https://aws-agentic-msp.devpost.com/"
   },
   "devpost:31644": {
@@ -1282,6 +1311,7 @@
     },
     "status": "digested",
     "title": "AI OpenBuild",
+    "urgent_flagged_at": "2026-12-08T17:31:15+00:00",
     "url": "https://ai-openbuild.devpost.com/"
   },
   "devpost:32009": {
@@ -1710,6 +1740,34 @@
     "title": "Global Perceive Drawing Challenge",
     "url": "https://perceive-drawing-challenge.devpost.com/"
   },
+  "devpost:32230": {
+    "deadline": "2026-12-31T17:00:00-05:00",
+    "digested_at": "2026-12-08T17:31:15+00:00",
+    "end_date": "2026-12-31",
+    "first_seen": "2026-12-08T17:31:15+00:00",
+    "score": 44.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        14.8,
+        "$5,000 prize"
+      ],
+      "registrations": [
+        5.0,
+        "183 registered"
+      ],
+      "time": [
+        15.0,
+        "23 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "HackTheFashion Global'26",
+    "url": "https://hackthefashion-global-26.devpost.com/"
+  },
   "devpost:32231": {
     "deadline": "2026-12-07T00:00:00-05:00",
     "digested_at": "2026-12-02T00:52:47+00:00",
@@ -2056,5 +2114,33 @@
     "status": "digested",
     "title": "GenomeX: Decoding the Blueprint of Life",
     "url": "https://genomex.devpost.com/"
+  },
+  "devpost:32350": {
+    "deadline": "2026-12-31T20:00:00-05:00",
+    "digested_at": "2026-12-08T17:31:15+00:00",
+    "end_date": "2027-01-01",
+    "first_seen": "2026-12-08T17:31:15+00:00",
+    "score": 42.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        12.0,
+        "$1,000 prize"
+      ],
+      "registrations": [
+        5.0,
+        "3 registered"
+      ],
+      "time": [
+        15.0,
+        "24 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "CSAI RESEARCH | WINTER 26",
+    "url": "https://csai-research-winter-26.devpost.com/"
   }
 }
