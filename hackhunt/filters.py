@@ -2,6 +2,7 @@
 
 from datetime import date
 
+from . import prizes
 from .config import Settings
 from .models import Hackathon
 
@@ -11,12 +12,25 @@ def basic_drop_reason(h: Hackathon, settings: Settings, today: date) -> str | No
         return f"not online ({h.location or 'no location'})"
     if h.invite_only:
         return "invite only"
+    reason = prize_drop_reason(h)
+    if reason:
+        return reason
     days = h.days_left(today)
     if days is None:
         return "no deadline found"
     if days < settings.min_days_left:
         return f"only {days} days left (minimum {settings.min_days_left})"
     return None
+
+
+def prize_drop_reason(h: Hackathon) -> str | None:
+    """Only cash prizes count. An unannounced prize isn't saved as dropped
+    (listing-stage drops never are), so it's checked again on the next run."""
+    if h.prize_kind == prizes.CASH:
+        return None
+    if h.prize_kind == prizes.NON_CASH:
+        return f"no cash prize ({h.prize_text or 'no prizes listed'})"
+    return f"prize not announced yet ({h.prize_text or 'nothing listed'})"
 
 
 def eligibility_drop_reason(h: Hackathon, settings: Settings) -> str | None:

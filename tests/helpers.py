@@ -8,7 +8,7 @@ TODAY = date(2026, 11, 15)
 
 def make(**kw) -> Hackathon:
     defaults = dict(id="devpost:1", source="devpost", title="Test Hack", url="https://x.devpost.com/",
-                    online=True, end_date=date(2026, 12, 1))
+                    online=True, end_date=date(2026, 12, 1), prize_kind="cash")
     defaults.update(kw)
     return Hackathon(**defaults)
 

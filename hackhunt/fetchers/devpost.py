@@ -9,6 +9,7 @@ from datetime import date, datetime
 
 import requests
 
+from .. import prizes
 from ..models import Hackathon
 
 log = logging.getLogger(__name__)
@@ -105,10 +106,18 @@ def parse_listing_item(raw: dict) -> Hackathon:
         location=location,
         prize_usd=parse_usd(prize_text),
         prize_text=prize_text,
+        prize_kind=prize_kind(raw.get("prizes_counts"), prize_text),
         themes=[t["name"] for t in raw.get("themes") or []],
         registrations=raw.get("registrations_count"),
         invite_only=bool(raw.get("invite_only")),
     )
+
+
+def prize_kind(counts: object, prize_text: str) -> str:
+    """Devpost counts cash and non-cash ("other") prizes for us."""
+    if isinstance(counts, dict) and isinstance(counts.get("cash"), int):
+        return prizes.CASH if counts["cash"] > 0 else prizes.NON_CASH
+    return prizes.classify(prize_text)
 
 
 def parse_detail(page: str, h: Hackathon) -> bool:

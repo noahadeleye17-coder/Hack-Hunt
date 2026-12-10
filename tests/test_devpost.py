@@ -3,7 +3,7 @@ import unittest
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from hackhunt.fetchers.devpost import parse_detail, parse_listing_item, parse_period, parse_usd
+from hackhunt.fetchers.devpost import parse_detail, parse_listing_item, parse_period, parse_usd, prize_kind
 from hackhunt.models import today_lagos
 
 from .helpers import make
@@ -25,6 +25,13 @@ class ListingTest(unittest.TestCase):
         self.assertEqual(first.end_date, date(2026, 12, 4))
         self.assertIn("Machine Learning/AI", first.themes)
         self.assertTrue(all(h.end_date for h in items))
+        self.assertEqual(first.prize_kind, "cash")
+
+    def test_cash_prize_count(self):
+        self.assertEqual(prize_kind({"cash": 2, "other": 1}, "$5,000"), "cash")
+        self.assertEqual(prize_kind({"cash": 0, "other": 3}, "$5,000"), "non-cash")
+        self.assertEqual(prize_kind({"cash": 0, "other": 0}, ""), "non-cash")
+        self.assertEqual(prize_kind(None, "$5,000"), "cash")  # no counts: read the text
 
     def test_period_formats(self):
         self.assertEqual(parse_period("Oct 30 - Dec 04, 2026"), (date(2026, 10, 30), date(2026, 12, 4)))

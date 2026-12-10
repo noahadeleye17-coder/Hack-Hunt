@@ -21,6 +21,11 @@ class BasicTest(unittest.TestCase):
         self.assertIsNone(basic_drop_reason(make(end_date=date(2026, 11, 20)), settings(), TODAY))
         self.assertIn("4 days left", basic_drop_reason(make(end_date=date(2026, 11, 19)), settings(), TODAY))
 
+    def test_needs_a_cash_prize(self):
+        swag = make(prize_kind="non-cash", prize_text="Swag")
+        self.assertIn("no cash prize", basic_drop_reason(swag, settings(), TODAY))
+        self.assertIn("not announced", basic_drop_reason(make(prize_kind="unknown"), settings(), TODAY))
+
     def test_no_deadline(self):
         self.assertEqual(basic_drop_reason(make(end_date=None), settings(), TODAY), "no deadline found")
 

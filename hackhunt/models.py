@@ -25,6 +25,7 @@ class Hackathon:
     location: str = ""
     prize_usd: float | None = None  # None when the prize isn't in USD
     prize_text: str = ""
+    prize_kind: str = "unknown"  # "cash", "non-cash" or "unknown" (see prizes.py)
     themes: list[str] = field(default_factory=list)
     eligibility: list[str] = field(default_factory=list)
     countries_mode: str = ""  # "included", "excluded" or "" if no country list
