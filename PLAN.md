@@ -63,6 +63,14 @@ id, source, title, url, organizer, start/end dates, submission deadline, online/
 - A second run the same day sends nothing new.
 - Basic tests for filters and scoring.
 
+### Added after Phase 1
+- HackList (hacklist.io) as a second source. Its discover page carries every listing as JSON in the
+  Next.js payload, so it's one request. Hackathons only; anything already in the Devpost listing or
+  seen before is skipped.
+- Cash prizes only. Devpost gives a count of cash prizes per hackathon. HackList's prize line is read
+  as text (`prizes.py`): real currency counts, and so do USDC and USDT; credits, swag, subscriptions
+  and other tokens don't. "To be announced" is skipped but rechecked each run.
+
 ## Phase 2 (later)
 - LLM briefs for the top 2–3: read rules + judging criteria, write 2–3 ideas with Ghost Data–level depth. Provider: TBD (Gemini free tier vs Claude API).
 - More sources: MLH, DoraHacks, lablab.ai.
