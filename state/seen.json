@@ -1484,6 +1484,7 @@
     },
     "status": "digested",
     "title": "Silicon Valley Buildathon",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://silicon-valley-buildathon.devpost.com/"
   },
   "devpost:32061": {
@@ -2007,6 +2008,15 @@
     "title": "Global Open source competition (Elite Coders Winter of Code)",
     "url": "https://ecwoc.devpost.com/"
   },
+  "devpost:32274": {
+    "deadline": "2026-12-27T23:45:00-05:00",
+    "end_date": "2026-12-28",
+    "first_seen": "2026-12-13T20:43:26+00:00",
+    "reason": "eligibility says \"high school students only\"",
+    "status": "dropped",
+    "title": "NeuroAI Hackathon",
+    "url": "https://neuroai-hackathon.devpost.com/"
+  },
   "devpost:32282": {
     "deadline": "2026-12-28T15:00:00-05:00",
     "digested_at": "2026-12-02T00:52:47+00:00",
@@ -2453,6 +2463,7 @@
     },
     "status": "digested",
     "title": "Rive Realm Challenge",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://contra.com/community/topic/riverealmchallenge"
   },
   "hacklist:1cc48cf7-1f5a-498f-ab47-c780126057c8": {
@@ -2707,6 +2718,34 @@
     "title": "ROGII Wellbore Curves Recognition",
     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing"
   },
+  "hacklist:66f9962e-58d3-49b3-9be1-27c2211e4b58": {
+    "deadline": null,
+    "digested_at": "2026-12-13T20:43:26+00:00",
+    "end_date": "2026-12-20",
+    "first_seen": "2026-12-13T20:43:26+00:00",
+    "score": 15.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        0.0,
+        "prize INR 3,00,000 (not USD, not scored)"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "7 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Build to Lead Challenge 2026-27",
+    "url": "https://console.reskilll.com/events/build-to-lead-challenge-2026-27"
+  },
   "hacklist:74983095-0ca5-44cf-aa7c-23810152570c": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -2733,6 +2772,7 @@
     },
     "status": "digested",
     "title": "Dabao Open Hardware Hackathon",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://luma.com/qivci0a6"
   },
   "hacklist:7611c885-1c55-4610-9328-b1c279777e1c": {
@@ -2789,6 +2829,7 @@
     },
     "status": "digested",
     "title": "OfEd Agent Engineering Hackathon 2026",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412"
   },
   "hacklist:9bf2bc44-e3a4-4cfd-a0d3-5a3211e89435": {
@@ -3097,6 +3138,7 @@
     },
     "status": "digested",
     "title": "$$100K Hackathon (Ship or Die)",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://www.ship-or-die.com/100k-hackathon"
   },
   "hacklist:d4ed0de6-ea99-4999-9a5c-3e2bcaa0f0e1": {
@@ -3237,6 +3279,7 @@
     },
     "status": "digested",
     "title": "Long Tail Hackathon (Coingecko API x Superteam)",
+    "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data"
   },
   "hacklist:f04bb07a-b244-464d-8cb0-d15805013d9b": {
