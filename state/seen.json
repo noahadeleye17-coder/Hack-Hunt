@@ -282,6 +282,7 @@
     },
     "status": "digested",
     "title": "AI Agents for Founders Challenge — HETIC 2026",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://ai-agents-founders-hetic-26.devpost.com/"
   },
   "devpost:31504": {
@@ -1456,6 +1457,7 @@
     },
     "status": "digested",
     "title": "Ryze Hacks 2026",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://ryzehacks.devpost.com/"
   },
   "devpost:32060": {
@@ -1542,6 +1544,7 @@
     },
     "status": "digested",
     "title": "Arioron Think 2026",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://arioron-think-2026.devpost.com/"
   },
   "devpost:32072": {
@@ -1628,6 +1631,34 @@
     "status": "digested",
     "title": "FRONTIER//26",
     "url": "https://frontier26.devpost.com/"
+  },
+  "devpost:32103": {
+    "deadline": "2027-01-17T17:00:00-05:00",
+    "digested_at": "2026-12-15T00:07:10+00:00",
+    "end_date": "2027-01-17",
+    "first_seen": "2026-12-15T00:07:10+00:00",
+    "score": 28.9,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        15.9,
+        "$9,420 prize"
+      ],
+      "registrations": [
+        3.0,
+        "444 registered"
+      ],
+      "time": [
+        10.0,
+        "33 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Syntax Hacks 2026",
+    "url": "https://syntax-hacks-2026.devpost.com/"
   },
   "devpost:32134": {
     "deadline": "2026-12-08T17:00:00-05:00",
@@ -1978,6 +2009,7 @@
     },
     "status": "digested",
     "title": "Innovate for Impact",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://innovate-for-impact-32265.devpost.com/"
   },
   "devpost:32267": {
@@ -2127,6 +2159,7 @@
     },
     "status": "digested",
     "title": "Hack4Service: AcessHack",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://hack4service-neurohack.devpost.com/"
   },
   "devpost:32334": {
@@ -2353,6 +2386,34 @@
     "title": "Google – Agent Harness on Physical-Engineering's Last Exam",
     "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
   },
+  "hacklist:0537a42c-c487-4237-8390-4c1cdcd0d226": {
+    "deadline": null,
+    "digested_at": "2026-12-15T00:07:10+00:00",
+    "end_date": "2026-12-21",
+    "first_seen": "2026-12-15T00:07:10+00:00",
+    "score": 38.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        20.0,
+        "$100,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        8.0,
+        "6 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Fireworks Ultra-fast Buildathon",
+    "url": "https://ultra-fast-buildathon.fireworks.ai/"
+  },
   "hacklist:0ce34ac8-cd6c-4e49-8e32-cde4c60f5f18": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -2379,6 +2440,7 @@
     },
     "status": "digested",
     "title": "Meta Horizon Creator Competition: Game Build",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://mhcp-game-build.devpost.com/"
   },
   "hacklist:12b68e11-bbc9-4f7e-8988-bfcdbe9df06e": {
@@ -2520,6 +2582,7 @@
     },
     "status": "digested",
     "title": "Show Me the Use Case: Fiber Network Product Hackathon",
+    "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://talk.nervos.org/t/show-me-the-use-case-fiber-network-product-hackathon-announcement/11371"
   },
   "hacklist:2222a74d-80b0-4404-960f-7eb102365dc1": {
