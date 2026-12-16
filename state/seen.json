@@ -2725,6 +2725,34 @@
     "title": "FlagOS Open Computing Global Challenge Season 2",
     "url": "https://www.kaggle.com/competitions/flag-os-open-computing-global-challenge-track-1"
   },
+  "hacklist:56a9c2a4-8414-4531-bba1-627fd081cf36": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2027-01-06",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 27.7,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        12.7,
+        "$1,500 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "21 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Bytex Open-Source Trading Engine Hackathon",
+    "url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail"
+  },
   "hacklist:5b8dfa15-4575-4bb1-8d68-9c70d84b19c4": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -2781,6 +2809,34 @@
     "title": "ROGII Wellbore Curves Recognition",
     "url": "https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing"
   },
+  "hacklist:6541be12-1108-4990-93df-22f7f59d15f8": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2027-02-04",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 30.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        20.0,
+        "$100,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "50 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Elysium Precompiles Hackathon",
+    "url": "https://taikai.network/kinetiq/hackathons/ElysiumPrecompilesHackathon?token=SUGNXZHSZHVDBVE7"
+  },
   "hacklist:66f9962e-58d3-49b3-9be1-27c2211e4b58": {
     "deadline": null,
     "digested_at": "2026-12-13T20:43:26+00:00",
@@ -2808,6 +2864,34 @@
     "status": "digested",
     "title": "Build to Lead Challenge 2026-27",
     "url": "https://console.reskilll.com/events/build-to-lead-challenge-2026-27"
+  },
+  "hacklist:6e37a991-ddf3-4362-a76e-3a0780dabaf6": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2026-12-24",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 35.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        20.0,
+        "$100,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "8 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "OM Builders Hackathon",
+    "url": "https://omdot.fun/hackathon"
   },
   "hacklist:74983095-0ca5-44cf-aa7c-23810152570c": {
     "deadline": null,
@@ -2894,6 +2978,90 @@
     "title": "OfEd Agent Engineering Hackathon 2026",
     "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412"
+  },
+  "hacklist:831bb990-053a-4d39-ba6b-e07b03d10841": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2027-01-15",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 34.3,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        19.3,
+        "$65,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "30 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "BNB Privacy Hackathon",
+    "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon"
+  },
+  "hacklist:8f62fb94-ff33-4f64-949c-50f5b66546ef": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2026-12-22",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        12.0,
+        "$1,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        8.0,
+        "6 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Solana Blitz v11",
+    "url": "https://luma.com/9psgd8hp"
+  },
+  "hacklist:94bf5396-1ccb-411d-b704-765c7e4f18e4": {
+    "deadline": null,
+    "digested_at": "2026-12-16T01:48:26+00:00",
+    "end_date": "2027-03-20",
+    "first_seen": "2026-12-16T01:48:26+00:00",
+    "score": 22.6,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        17.6,
+        "$25,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        5.0,
+        "94 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Colosseum Eternal",
+    "url": "https://arena.colosseum.org/eternal"
   },
   "hacklist:9bf2bc44-e3a4-4cfd-a0d3-5a3211e89435": {
     "deadline": null,
@@ -3258,6 +3426,7 @@
     },
     "status": "digested",
     "title": "Homingo Hack Days",
+    "urgent_flagged_at": "2026-12-16T01:48:26+00:00",
     "url": "https://allhackathons.com/hackathon/homingo-hack-days/"
   },
   "hacklist:d96e5cac-a998-4f35-ab91-6c2fd1e1ef6e": {
