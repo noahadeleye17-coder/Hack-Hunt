@@ -3372,6 +3372,34 @@
     "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://www.ship-or-die.com/100k-hackathon"
   },
+  "hacklist:d46966d6-9db6-4b21-b52a-10d498ba5271": {
+    "deadline": null,
+    "digested_at": "2026-12-16T16:34:31+00:00",
+    "end_date": "2026-12-23",
+    "first_seen": "2026-12-16T16:34:31+00:00",
+    "score": 39.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        14.8,
+        "$5,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "7 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Night Shift AI Hackathon",
+    "url": "https://www.wemakedevs.org/hackathons/nightshift"
+  },
   "hacklist:d4ed0de6-ea99-4999-9a5c-3e2bcaa0f0e1": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
