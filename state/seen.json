@@ -168,6 +168,7 @@
     },
     "status": "digested",
     "title": "Arbiter Hacks V1",
+    "urgent_flagged_at": "2026-12-18T11:51:40+00:00",
     "url": "https://arbiter-hacks-v1.devpost.com/"
   },
   "devpost:31083": {
@@ -2414,7 +2415,36 @@
     },
     "status": "digested",
     "title": "Fireworks Ultra-fast Buildathon",
+    "urgent_flagged_at": "2026-12-18T11:51:40+00:00",
     "url": "https://ultra-fast-buildathon.fireworks.ai/"
+  },
+  "hacklist:05f42963-f175-4a9f-b203-284dd862bc6b": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-01-17",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 44.5,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        19.5,
+        "$73,343 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "30 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "FrostByte",
+    "url": "https://frost-byte.devpost.com/"
   },
   "hacklist:0ce34ac8-cd6c-4e49-8e32-cde4c60f5f18": {
     "deadline": null,
@@ -2471,6 +2501,7 @@
     },
     "status": "digested",
     "title": "Dark Factory Hackathon",
+    "urgent_flagged_at": "2026-12-18T11:51:40+00:00",
     "url": "https://starfieldlabs.ai/"
   },
   "hacklist:143e8164-c29a-4ddc-8552-f8450bd221f9": {
@@ -2500,6 +2531,34 @@
     "status": "digested",
     "title": "Fireworks Ultra-fast Buildathon",
     "url": "https://ultra-fast-buildathon.fireworks.ai/registration"
+  },
+  "hacklist:14c53092-9173-4a9a-b469-042bc10b8d0c": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2026-12-27",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 42.3,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        17.3,
+        "$20,540 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "9 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "checkpoint x lineage - unfinished business",
+    "url": "https://checkpoint-x-lineage.devpost.com/"
   },
   "hacklist:15b548ac-8e4f-41ab-b06a-c394852b5cf2": {
     "deadline": null,
@@ -2673,6 +2732,118 @@
     "title": "Merry Shipmas 2026",
     "urgent_flagged_at": "2026-12-17T12:12:29+00:00",
     "url": "https://merryshipmas.com/"
+  },
+  "hacklist:2b35be91-49ba-42fe-8078-ecf9c7ed9a20": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2026-12-27",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 42.9,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        17.9,
+        "$29,961 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "9 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "ForgeHacks December 2026",
+    "url": "https://forgehacks-december-2026.devpost.com/"
+  },
+  "hacklist:3288ffa6-957d-4915-936c-d1e8b9e39bef": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-03-31",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 31.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        16.0,
+        "$10,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        5.0,
+        "103 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "MACHINE AGE",
+    "url": "https://machineage.devpost.com/"
+  },
+  "hacklist:3b93f6e1-59b3-4e4d-a0a1-5a9f5be0a2d0": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-02-12",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 34.6,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        14.6,
+        "$4,590 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "56 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "BurHacks - AI For The Little Things",
+    "url": "https://burhacks.devpost.com/"
+  },
+  "hacklist:485806be-75dc-49f4-8c5f-9378013675b3": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-01-18",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 30.3,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        10.3,
+        "$375 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "31 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "AI-Agentathon",
+    "url": "https://ai-agentathon-32407.devpost.com/"
   },
   "hacklist:4c59d351-6b5c-42d1-b989-85994ce694c9": {
     "deadline": null,
@@ -2900,6 +3071,34 @@
     "title": "OM Builders Hackathon",
     "url": "https://omdot.fun/hackathon"
   },
+  "hacklist:6ffacb9e-11eb-46f7-9e16-5583c79bec54": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-01-09",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 25.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "prize ₹1,00,000 (not USD, not scored)"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "22 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "SKYVEX'27",
+    "url": "https://skyvex.devfolio.co/"
+  },
   "hacklist:74983095-0ca5-44cf-aa7c-23810152570c": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -2986,6 +3185,34 @@
     "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412"
   },
+  "hacklist:77e225d8-30aa-4b61-b63c-72a53d33bd83": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-02-01",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 33.2,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        13.2,
+        "$2,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "45 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "url": "https://speeddemon.dev/2027/"
+  },
   "hacklist:831bb990-053a-4d39-ba6b-e07b03d10841": {
     "deadline": null,
     "digested_at": "2026-12-16T01:48:26+00:00",
@@ -3069,6 +3296,34 @@
     "status": "digested",
     "title": "Colosseum Eternal",
     "url": "https://arena.colosseum.org/eternal"
+  },
+  "hacklist:9bc8577d-29db-4fc9-970f-c804471602fc": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-03-31",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 27.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        12.0,
+        "$1,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        5.0,
+        "103 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "PWR Global Build Challenge",
+    "url": "https://pwr.build?via=Benita"
   },
   "hacklist:9bf2bc44-e3a4-4cfd-a0d3-5a3211e89435": {
     "deadline": null,
@@ -3267,6 +3522,90 @@
     "title": "DeveloperWeek New York 2027 Hackathon",
     "url": "https://developerweek-new-york-2027.devpost.com/"
   },
+  "hacklist:c0c48776-038c-4171-a628-4d8e0a61cd61": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-04-11",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 23.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        8.0,
+        "$100 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        5.0,
+        "114 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Knightlytics",
+    "url": "https://knightlytics.devpost.com/"
+  },
+  "hacklist:c1f1d12e-a1ab-40e1-891a-5b92550d7448": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-01-23",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 20.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "prize €500 (not USD, not scored)"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "36 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Women in Data 2026",
+    "url": "https://women-in-data-2026.devpost.com/"
+  },
+  "hacklist:c238ec82-245f-45ae-afea-a4475d72afd9": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2026-12-31",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 35.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        10.8,
+        "$500 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "13 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Slapjam #4",
+    "url": "https://slapjam.ai/"
+  },
   "hacklist:c7694573-f193-442b-8b9e-41e2c830221d": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -3436,6 +3775,34 @@
     "title": "Checkpoint 1: Games for Good",
     "url": "https://checkpoint-1.devpost.com/"
   },
+  "hacklist:d757d12b-f3e3-4633-99a4-4ed36240a36d": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-09-10",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 41.4,
+    "score_breakdown": {
+      "interests": [
+        20.0,
+        "matches AI/agents, Backend"
+      ],
+      "prize": [
+        16.4,
+        "$12,500 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        5.0,
+        "266 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+    "url": "https://devnetwork-api-hackathon-2027.devpost.com/"
+  },
   "hacklist:d8143701-9a4a-4c00-bb93-4d2a33aeab15": {
     "deadline": null,
     "digested_at": "2026-12-10T21:44:57+00:00",
@@ -3519,6 +3886,7 @@
     },
     "status": "digested",
     "title": "Code Olympics Winter Championship 2026",
+    "urgent_flagged_at": "2026-12-18T11:51:40+00:00",
     "url": "https://codeolympics.com/winter-2026/"
   },
   "hacklist:df598166-f76a-438c-8017-cce37b606015": {
@@ -3549,6 +3917,34 @@
     "title": "Long Tail Hackathon (Coingecko API x Superteam)",
     "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data"
+  },
+  "hacklist:eb5e8445-dce4-4828-b0e1-e92defc7b113": {
+    "deadline": null,
+    "digested_at": "2026-12-18T11:51:40+00:00",
+    "end_date": "2027-01-15",
+    "first_seen": "2026-12-18T11:51:40+00:00",
+    "score": 35.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        10.8,
+        "$490 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "28 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Agent Season 1",
+    "url": "https://play.zoagames.com/arena"
   },
   "hacklist:f04bb07a-b244-464d-8cb0-d15805013d9b": {
     "deadline": null,
