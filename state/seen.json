@@ -3749,6 +3749,7 @@
     },
     "status": "digested",
     "title": "Night Shift AI Hackathon",
+    "urgent_flagged_at": "2026-12-20T11:27:46+00:00",
     "url": "https://www.wemakedevs.org/hackathons/nightshift"
   },
   "hacklist:d4ed0de6-ea99-4999-9a5c-3e2bcaa0f0e1": {
@@ -3977,6 +3978,34 @@
     "status": "digested",
     "title": "Kalpa 2026: Deep Tech Hackathon",
     "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531"
+  },
+  "hacklist:f3f9df3e-3351-4146-abb4-f1cffc45078a": {
+    "deadline": null,
+    "digested_at": "2026-12-20T11:27:46+00:00",
+    "end_date": "2027-01-17",
+    "first_seen": "2026-12-20T11:27:46+00:00",
+    "score": 38.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        13.8,
+        "$2,750 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "28 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "VisionPsy Hackathon: Build Agents That See",
+    "url": "https://dorahacks.io/hackathon/visionpsy/detail"
   },
   "hacklist:fa7cc971-acc4-4fe4-80f6-d51d6abc6bf8": {
     "deadline": null,
