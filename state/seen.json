@@ -1,33 +1,4 @@
 {
-  "devpost:26475": {
-    "deadline": "2026-11-20T15:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-20",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 42.8,
-    "score_breakdown": {
-      "interests": [
-        20.0,
-        "matches AI/agents, Fintech"
-      ],
-      "prize": [
-        11.8,
-        "$900 prize"
-      ],
-      "registrations": [
-        3.0,
-        "276 registered"
-      ],
-      "time": [
-        8.0,
-        "5 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Dakar Bitcoin Hack by BTrust",
-    "urgent_flagged_at": "2026-11-17T15:19:58+00:00",
-    "url": "https://dakar-bitcoin-hack-2026.devpost.com/"
-  },
   "devpost:30456": {
     "deadline": "2026-11-21T02:45:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -840,35 +811,6 @@
     "title": "Code for Change",
     "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
     "url": "https://code-for-change-global.devpost.com/"
-  },
-  "devpost:31795": {
-    "deadline": "2026-11-20T17:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-20",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 30.4,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        9.4,
-        "$225 prize"
-      ],
-      "registrations": [
-        3.0,
-        "275 registered"
-      ],
-      "time": [
-        8.0,
-        "5 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "AccessED Hacks",
-    "urgent_flagged_at": "2026-11-17T15:19:58+00:00",
-    "url": "https://accessed-hacks.devpost.com/"
   },
   "devpost:31796": {
     "deadline": "2026-11-22T17:00:00-05:00",
@@ -3071,6 +3013,7 @@
     },
     "status": "digested",
     "title": "OM Builders Hackathon",
+    "urgent_flagged_at": "2026-12-21T13:57:18+00:00",
     "url": "https://omdot.fun/hackathon"
   },
   "hacklist:6ffacb9e-11eb-46f7-9e16-5583c79bec54": {
