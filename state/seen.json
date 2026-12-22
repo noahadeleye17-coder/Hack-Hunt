@@ -1,33 +1,4 @@
 {
-  "devpost:30456": {
-    "deadline": "2026-11-21T02:45:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-21",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 33.0,
-    "score_breakdown": {
-      "interests": [
-        20.0,
-        "matches AI/agents, Africa/social impact"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "84 registered"
-      ],
-      "time": [
-        8.0,
-        "6 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Bridge The Gap Hacks",
-    "urgent_flagged_at": "2026-11-18T14:55:42+00:00",
-    "url": "https://sq-hacks.devpost.com/"
-  },
   "devpost:30657": {
     "deadline": "2026-11-21T18:00:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
