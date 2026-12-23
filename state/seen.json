@@ -1,33 +1,4 @@
 {
-  "devpost:30657": {
-    "deadline": "2026-11-21T18:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-22",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 29.9,
-    "score_breakdown": {
-      "interests": [
-        0.0,
-        "no interest match"
-      ],
-      "prize": [
-        9.9,
-        "$300 prize"
-      ],
-      "registrations": [
-        5.0,
-        "103 registered"
-      ],
-      "time": [
-        15.0,
-        "7 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Teens Hack Houston Hackathon",
-    "urgent_flagged_at": "2026-11-19T15:00:38+00:00",
-    "url": "https://tripleh.devpost.com/"
-  },
   "devpost:30740": {
     "deadline": "2027-01-15T07:00:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -256,35 +227,6 @@
     "title": "Code For DFW",
     "urgent_flagged_at": "2026-11-23T17:01:43+00:00",
     "url": "https://code-for-dfw.devpost.com/"
-  },
-  "devpost:31549": {
-    "deadline": "2026-11-22T10:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-22",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 51.6,
-    "score_breakdown": {
-      "interests": [
-        20.0,
-        "matches AI/agents, Backend"
-      ],
-      "prize": [
-        11.6,
-        "$800 prize"
-      ],
-      "registrations": [
-        5.0,
-        "32 registered"
-      ],
-      "time": [
-        15.0,
-        "7 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "KUK VIRTUAL HACKATHON",
-    "urgent_flagged_at": "2026-11-19T15:00:38+00:00",
-    "url": "https://kuk-virtual-hackathon.devpost.com/"
   },
   "devpost:31552": {
     "deadline": "2026-12-16T02:45:00-05:00",
@@ -723,36 +665,8 @@
     },
     "status": "digested",
     "title": "GenHacks",
+    "urgent_flagged_at": "2026-12-23T12:57:11+00:00",
     "url": "https://genhacks-open.devpost.com/"
-  },
-  "devpost:31789": {
-    "deadline": "2026-11-21T23:59:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-22",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 28.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches AI/agents"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        3.0,
-        "528 registered"
-      ],
-      "time": [
-        15.0,
-        "7 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "STEM2Connect AI Hackathon",
-    "urgent_flagged_at": "2026-11-19T15:00:38+00:00",
-    "url": "https://stem2connect-online-hackathon.devpost.com/"
   },
   "devpost:31794": {
     "deadline": "2026-12-01T20:00:00-05:00",
@@ -782,35 +696,6 @@
     "title": "Code for Change",
     "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
     "url": "https://code-for-change-global.devpost.com/"
-  },
-  "devpost:31796": {
-    "deadline": "2026-11-22T17:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-22",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 37.8,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        9.8,
-        "$280 prize"
-      ],
-      "registrations": [
-        3.0,
-        "467 registered"
-      ],
-      "time": [
-        15.0,
-        "7 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "SafeSpace Hacks",
-    "urgent_flagged_at": "2026-11-19T15:00:38+00:00",
-    "url": "https://safespace-hacks.devpost.com/"
   },
   "devpost:31797": {
     "deadline": "2026-12-10T17:00:00-05:00",
@@ -1545,6 +1430,7 @@
     },
     "status": "digested",
     "title": "FRONTIER//26",
+    "urgent_flagged_at": "2026-12-23T12:57:11+00:00",
     "url": "https://frontier26.devpost.com/"
   },
   "devpost:32103": {
@@ -2676,6 +2562,34 @@
     "title": "ForgeHacks December 2026",
     "url": "https://forgehacks-december-2026.devpost.com/"
   },
+  "hacklist:2ff974f1-7af0-4a9a-8294-3e63ce024cb2": {
+    "deadline": null,
+    "digested_at": "2026-12-23T12:57:11+00:00",
+    "end_date": "2027-01-10",
+    "first_seen": "2026-12-23T12:57:11+00:00",
+    "score": 37.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        12.0,
+        "$1,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "18 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Callin.io Hackathon: Edition 1",
+    "url": "https://callin.io/hackathon"
+  },
   "hacklist:3288ffa6-957d-4915-936c-d1e8b9e39bef": {
     "deadline": null,
     "digested_at": "2026-12-18T11:51:40+00:00",
@@ -3297,6 +3211,7 @@
     },
     "status": "digested",
     "title": "HackTheFuture Hackathon",
+    "urgent_flagged_at": "2026-12-23T12:57:11+00:00",
     "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918"
   },
   "hacklist:a4df14cc-5852-4d4c-8351-8bf4ea29d752": {
@@ -3948,5 +3863,33 @@
     "status": "digested",
     "title": "NFL Big Data Bowl 2027",
     "url": "https://www.kaggle.com/c/nfl-big-data-bowl-2027"
+  },
+  "hacklist:ff01aff9-33e8-4db4-b59d-2d3329c54074": {
+    "deadline": null,
+    "digested_at": "2026-12-23T12:57:11+00:00",
+    "end_date": "2027-01-01",
+    "first_seen": "2026-12-23T12:57:11+00:00",
+    "score": 38.9,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        13.9,
+        "$3,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "9 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Telegraph Season II Hackathon: Part 2",
+    "url": "https://guild.xyz/telegraph/home#role-02320123-768c-4b29-b276-774afddb4980"
   }
 }
