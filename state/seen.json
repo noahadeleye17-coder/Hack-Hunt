@@ -2646,6 +2646,62 @@
     "title": "BurHacks - AI For The Little Things",
     "url": "https://burhacks.devpost.com/"
   },
+  "hacklist:44918b0d-324b-4478-afc9-c87bae06b96b": {
+    "deadline": null,
+    "digested_at": "2026-12-24T13:02:19+00:00",
+    "end_date": "2027-01-25",
+    "first_seen": "2026-12-24T13:02:19+00:00",
+    "score": 24.8,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        14.8,
+        "$5,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "32 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Solana Latam Hackathon 2027",
+    "url": "https://luma.com/0297qcl0"
+  },
+  "hacklist:47d472a3-a561-4639-9294-61150e915b34": {
+    "deadline": null,
+    "digested_at": "2026-12-24T13:02:19+00:00",
+    "end_date": "2026-12-31",
+    "first_seen": "2026-12-24T13:02:19+00:00",
+    "score": 25.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        0.0,
+        "prize ₹1,00,000 cash (not USD, not scored)"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "7 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "LEXATRON India 2027",
+    "url": "https://lexatronindia.com/"
+  },
   "hacklist:485806be-75dc-49f4-8c5f-9378013675b3": {
     "deadline": null,
     "digested_at": "2026-12-18T11:51:40+00:00",
@@ -2729,6 +2785,34 @@
     "status": "digested",
     "title": "FlagOS Open Computing Global Challenge Season 2",
     "url": "https://www.kaggle.com/competitions/flag-os-open-computing-global-challenge-track-1"
+  },
+  "hacklist:5310ddc4-405e-409c-877e-3669b173848c": {
+    "deadline": null,
+    "digested_at": "2026-12-24T13:02:19+00:00",
+    "end_date": "2027-02-15",
+    "first_seen": "2026-12-24T13:02:19+00:00",
+    "score": 38.8,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches Backend"
+      ],
+      "prize": [
+        18.8,
+        "$50,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "53 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "CoinStats API Hackathon",
+    "url": "https://coinstats.app/api/hackathon/"
   },
   "hacklist:56a9c2a4-8414-4531-bba1-627fd081cf36": {
     "deadline": null,
