@@ -457,35 +457,6 @@
     "urgent_flagged_at": "2026-11-27T15:57:03+00:00",
     "url": "https://csc-winter-sparkathon.devpost.com/"
   },
-  "devpost:31683": {
-    "deadline": "2026-11-25T10:30:00-05:00",
-    "digested_at": "2026-11-16T08:10:08+00:00",
-    "end_date": "2026-11-25",
-    "first_seen": "2026-11-16T08:10:08+00:00",
-    "score": 20.0,
-    "score_breakdown": {
-      "interests": [
-        0.0,
-        "no interest match"
-      ],
-      "prize": [
-        0.0,
-        "prize ₹ 0 (not USD, not scored)"
-      ],
-      "registrations": [
-        5.0,
-        "92 registered"
-      ],
-      "time": [
-        15.0,
-        "9 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "BuildyourOwnWebsite",
-    "urgent_flagged_at": "2026-11-22T13:52:58+00:00",
-    "url": "https://buildyourownwebsite.devpost.com/"
-  },
   "devpost:31733": {
     "deadline": "2026-11-30T23:45:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -542,35 +513,6 @@
     "status": "digested",
     "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
     "url": "https://305codefestdec2026.devpost.com/"
-  },
-  "devpost:31737": {
-    "deadline": "2026-11-25T13:15:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-25",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 28.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches AI/agents"
-      ],
-      "prize": [
-        0.0,
-        "prize ₹ 500,000 (not USD, not scored)"
-      ],
-      "registrations": [
-        3.0,
-        "216 registered"
-      ],
-      "time": [
-        15.0,
-        "10 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "HackWithAditya",
-    "urgent_flagged_at": "2026-11-22T13:52:58+00:00",
-    "url": "https://hackwithaditya.devpost.com/"
   },
   "devpost:31767": {
     "deadline": "2026-12-12T17:00:00-05:00",
@@ -1602,6 +1544,7 @@
     },
     "status": "digested",
     "title": "ConstructEd 2026",
+    "urgent_flagged_at": "2026-12-26T12:14:40+00:00",
     "url": "https://constructed-2026.devpost.com/"
   },
   "devpost:32230": {
@@ -2533,6 +2476,34 @@
     "title": "Callin.io Hackathon: Edition 1",
     "url": "https://callin.io/hackathon"
   },
+  "hacklist:30a9da67-ff92-439e-bd77-c7044ed325b6": {
+    "deadline": null,
+    "digested_at": "2026-12-26T12:14:40+00:00",
+    "end_date": "2026-12-31",
+    "first_seen": "2026-12-26T12:14:40+00:00",
+    "score": 24.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        16.0,
+        "$10,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        8.0,
+        "5 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "NoahAI Nitro 07: Build Onchain Businesses",
+    "url": "https://trynoah.ai/hackathon"
+  },
   "hacklist:3288ffa6-957d-4915-936c-d1e8b9e39bef": {
     "deadline": null,
     "digested_at": "2026-12-18T11:51:40+00:00",
@@ -2927,6 +2898,34 @@
     "title": "OM Builders Hackathon",
     "urgent_flagged_at": "2026-12-21T13:57:18+00:00",
     "url": "https://omdot.fun/hackathon"
+  },
+  "hacklist:6e8fb64d-d59d-448e-94c6-372b0ddeb2ae": {
+    "deadline": null,
+    "digested_at": "2026-12-26T12:14:40+00:00",
+    "end_date": "2027-01-02",
+    "first_seen": "2026-12-26T12:14:40+00:00",
+    "score": 41.7,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        16.7,
+        "$15,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "7 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "virtax Holiday Hackathon",
+    "url": "https://virtax.dev/hackathon/"
   },
   "hacklist:6ffacb9e-11eb-46f7-9e16-5583c79bec54": {
     "deadline": null,
@@ -3579,6 +3578,34 @@
     "urgent_flagged_at": "2026-12-13T20:43:26+00:00",
     "url": "https://www.ship-or-die.com/100k-hackathon"
   },
+  "hacklist:d3b94958-c046-4d8a-b232-84a2b7de920c": {
+    "deadline": null,
+    "digested_at": "2026-12-26T12:14:40+00:00",
+    "end_date": "2027-01-31",
+    "first_seen": "2026-12-26T12:14:40+00:00",
+    "score": 36.0,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        16.0,
+        "$10,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        10.0,
+        "36 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Checkmate: The Chainguard Checks Hackathon",
+    "url": "https://www.wemakedevs.org/hackathons/checkmate"
+  },
   "hacklist:d46966d6-9db6-4b21-b52a-10d498ba5271": {
     "deadline": null,
     "digested_at": "2026-12-16T16:34:31+00:00",
@@ -3862,6 +3889,34 @@
     "status": "digested",
     "title": "VisionPsy Hackathon: Build Agents That See",
     "url": "https://dorahacks.io/hackathon/visionpsy/detail"
+  },
+  "hacklist:f5837059-f9ce-4c06-ad40-b4ec40d8dec2": {
+    "deadline": null,
+    "digested_at": "2026-12-26T12:14:40+00:00",
+    "end_date": "2027-01-01",
+    "first_seen": "2026-12-26T12:14:40+00:00",
+    "score": 33.3,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        15.3,
+        "$6,500 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        8.0,
+        "6 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Fly.io Hack-mas",
+    "url": "https://fly.io/hackmas/"
   },
   "hacklist:fa7cc971-acc4-4fe4-80f6-d51d6abc6bf8": {
     "deadline": null,
