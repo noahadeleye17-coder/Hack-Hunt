@@ -199,35 +199,6 @@
     "urgent_flagged_at": "2026-12-15T00:07:10+00:00",
     "url": "https://ai-agents-founders-hetic-26.devpost.com/"
   },
-  "devpost:31504": {
-    "deadline": "2026-11-25T18:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-26",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 30.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "31 registered"
-      ],
-      "time": [
-        15.0,
-        "11 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Code For DFW",
-    "urgent_flagged_at": "2026-11-23T17:01:43+00:00",
-    "url": "https://code-for-dfw.devpost.com/"
-  },
   "devpost:31552": {
     "deadline": "2026-12-16T02:45:00-05:00",
     "digested_at": "2026-12-08T17:31:15+00:00",
@@ -2245,6 +2216,7 @@
     },
     "status": "digested",
     "title": "checkpoint x lineage - unfinished business",
+    "urgent_flagged_at": "2026-12-27T12:28:56+00:00",
     "url": "https://checkpoint-x-lineage.devpost.com/"
   },
   "hacklist:15b548ac-8e4f-41ab-b06a-c394852b5cf2": {
