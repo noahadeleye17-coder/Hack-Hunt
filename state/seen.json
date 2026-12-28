@@ -742,35 +742,6 @@
     "title": "Teens in AI Global Challenge 2027",
     "url": "https://teens-in-ai.devpost.com/"
   },
-  "devpost:31907": {
-    "deadline": "2026-11-27T17:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-27",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 28.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches AI/agents"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        3.0,
-        "578 registered"
-      ],
-      "time": [
-        15.0,
-        "12 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Build Your First AI App",
-    "urgent_flagged_at": "2026-11-24T16:49:28+00:00",
-    "url": "https://build-your-first-ai-app.devpost.com/"
-  },
   "devpost:31924": {
     "deadline": "2027-01-31T06:30:00-05:00",
     "digested_at": "2026-11-29T14:51:57+00:00",
@@ -1544,6 +1515,7 @@
     },
     "status": "digested",
     "title": "HackTheFashion Global'26",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://hackthefashion-global-26.devpost.com/"
   },
   "devpost:32231": {
@@ -1734,6 +1706,7 @@
     },
     "status": "digested",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://urbanforge.devpost.com/"
   },
   "devpost:32285": {
@@ -2474,6 +2447,7 @@
     },
     "status": "digested",
     "title": "NoahAI Nitro 07: Build Onchain Businesses",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://trynoah.ai/hackathon"
   },
   "hacklist:3288ffa6-957d-4915-936c-d1e8b9e39bef": {
@@ -2586,6 +2560,7 @@
     },
     "status": "digested",
     "title": "LEXATRON India 2027",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://lexatronindia.com/"
   },
   "hacklist:485806be-75dc-49f4-8c5f-9378013675b3": {
@@ -2670,6 +2645,7 @@
     },
     "status": "digested",
     "title": "FlagOS Open Computing Global Challenge Season 2",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://www.kaggle.com/competitions/flag-os-open-computing-global-challenge-track-1"
   },
   "hacklist:5310ddc4-405e-409c-877e-3669b173848c": {
@@ -3435,6 +3411,7 @@
     },
     "status": "digested",
     "title": "Slapjam #4",
+    "urgent_flagged_at": "2026-12-28T15:18:37+00:00",
     "url": "https://slapjam.ai/"
   },
   "hacklist:c7694573-f193-442b-8b9e-41e2c830221d": {
@@ -3917,6 +3894,34 @@
     "status": "digested",
     "title": "NFL Big Data Bowl 2027",
     "url": "https://www.kaggle.com/c/nfl-big-data-bowl-2027"
+  },
+  "hacklist:fd01e1fd-a31c-47a5-bf45-34d8968e94f9": {
+    "deadline": null,
+    "digested_at": "2026-12-28T15:18:37+00:00",
+    "end_date": "2027-01-07",
+    "first_seen": "2026-12-28T15:18:37+00:00",
+    "score": 29.4,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        14.4,
+        "$4,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "10 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "GENESIS Winter 2027",
+    "url": "https://genesis.smartsng.dev/en"
   },
   "hacklist:ff01aff9-33e8-4db4-b59d-2d3329c54074": {
     "deadline": null,
