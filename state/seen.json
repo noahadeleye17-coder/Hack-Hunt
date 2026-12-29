@@ -1344,35 +1344,6 @@
     "title": "unihacks",
     "url": "https://unihacks-youth.devpost.com/"
   },
-  "devpost:32155": {
-    "deadline": "2026-11-27T21:00:00-05:00",
-    "digested_at": "2026-11-20T14:43:55+00:00",
-    "end_date": "2026-11-28",
-    "first_seen": "2026-11-20T14:43:55+00:00",
-    "score": 30.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Fintech"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "26 registered"
-      ],
-      "time": [
-        15.0,
-        "8 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "SMBP FinHack",
-    "urgent_flagged_at": "2026-11-25T16:37:18+00:00",
-    "url": "https://smbp-finhack.devpost.com/"
-  },
   "devpost:32161": {
     "deadline": "2026-12-20T17:00:00-05:00",
     "digested_at": "2026-12-06T14:59:26+00:00",
@@ -1904,6 +1875,7 @@
     },
     "status": "digested",
     "title": "CSAI RESEARCH | WINTER 26",
+    "urgent_flagged_at": "2026-12-29T14:21:44+00:00",
     "url": "https://csai-research-winter-26.devpost.com/"
   },
   "devpost:32369": {
@@ -2075,6 +2047,34 @@
     "status": "digested",
     "title": "FrostByte",
     "url": "https://frost-byte.devpost.com/"
+  },
+  "hacklist:0b7864e9-86f8-43ba-a7df-d2bb5b571312": {
+    "deadline": null,
+    "digested_at": "2026-12-29T14:21:44+00:00",
+    "end_date": "2027-01-17",
+    "first_seen": "2026-12-29T14:21:44+00:00",
+    "score": 38.9,
+    "score_breakdown": {
+      "interests": [
+        10.0,
+        "matches AI/agents"
+      ],
+      "prize": [
+        13.9,
+        "$3,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "19 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Frontier Security Hackathon 2027",
+    "url": "https://luma.com/jdrcdows"
   },
   "hacklist:0ce34ac8-cd6c-4e49-8e32-cde4c60f5f18": {
     "deadline": null,
@@ -3865,6 +3865,7 @@
     },
     "status": "digested",
     "title": "Fly.io Hack-mas",
+    "urgent_flagged_at": "2026-12-29T14:21:44+00:00",
     "url": "https://fly.io/hackmas/"
   },
   "hacklist:fa7cc971-acc4-4fe4-80f6-d51d6abc6bf8": {
@@ -3949,6 +3950,7 @@
     },
     "status": "digested",
     "title": "Telegraph Season II Hackathon: Part 2",
+    "urgent_flagged_at": "2026-12-29T14:21:44+00:00",
     "url": "https://guild.xyz/telegraph/home#role-02320123-768c-4b29-b276-774afddb4980"
   }
 }
