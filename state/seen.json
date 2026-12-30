@@ -639,35 +639,6 @@
     "urgent_flagged_at": "2026-11-27T15:57:03+00:00",
     "url": "https://firebasehybridaihackathon.devpost.com/"
   },
-  "devpost:31826": {
-    "deadline": "2026-11-28T18:00:00-05:00",
-    "digested_at": "2026-11-21T13:59:04+00:00",
-    "end_date": "2026-11-29",
-    "first_seen": "2026-11-21T13:59:04+00:00",
-    "score": 28.0,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches AI/agents"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        3.0,
-        "379 registered"
-      ],
-      "time": [
-        15.0,
-        "8 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Global AI Builder’s Challenge",
-    "urgent_flagged_at": "2026-11-26T16:10:02+00:00",
-    "url": "https://global-ai-builders-challenge.devpost.com/"
-  },
   "devpost:31873": {
     "deadline": "2027-02-01T00:00:00-05:00",
     "end_date": "2027-02-01",
@@ -2506,6 +2477,34 @@
     "title": "BurHacks - AI For The Little Things",
     "url": "https://burhacks.devpost.com/"
   },
+  "hacklist:3be4634c-97f9-492f-8317-82356f9ce372": {
+    "deadline": null,
+    "digested_at": "2026-12-30T13:29:47+00:00",
+    "end_date": "2027-01-07",
+    "first_seen": "2026-12-30T13:29:47+00:00",
+    "score": 32.6,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        17.6,
+        "$25,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        15.0,
+        "8 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "Vibed Hackathon",
+    "url": "https://vibed.cards/hackathon"
+  },
   "hacklist:44918b0d-324b-4478-afc9-c87bae06b96b": {
     "deadline": null,
     "digested_at": "2026-12-24T13:02:19+00:00",
@@ -2873,6 +2872,7 @@
     },
     "status": "digested",
     "title": "virtax Holiday Hackathon",
+    "urgent_flagged_at": "2026-12-30T13:29:47+00:00",
     "url": "https://virtax.dev/hackathon/"
   },
   "hacklist:6ffacb9e-11eb-46f7-9e16-5583c79bec54": {
