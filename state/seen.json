@@ -399,35 +399,6 @@
     "urgent_flagged_at": "2026-12-02T00:52:47+00:00",
     "url": "https://kiroween.devpost.com/"
   },
-  "devpost:31682": {
-    "deadline": "2026-11-30T03:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-30",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 39.9,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        9.9,
-        "$300 prize"
-      ],
-      "registrations": [
-        5.0,
-        "197 registered"
-      ],
-      "time": [
-        15.0,
-        "15 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "CSC Winter Sparkathon",
-    "urgent_flagged_at": "2026-11-27T15:57:03+00:00",
-    "url": "https://csc-winter-sparkathon.devpost.com/"
-  },
   "devpost:31733": {
     "deadline": "2026-11-30T23:45:00-05:00",
     "digested_at": "2026-11-15T19:14:25+00:00",
@@ -609,35 +580,6 @@
     "title": "Green Shift Hacks",
     "urgent_flagged_at": "2026-12-07T18:04:20+00:00",
     "url": "https://green-shift-hacks.devpost.com/"
-  },
-  "devpost:31808": {
-    "deadline": "2026-11-30T17:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-11-30",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 43.9,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches AI/agents"
-      ],
-      "prize": [
-        17.9,
-        "$30,000 prize"
-      ],
-      "registrations": [
-        1.0,
-        "2,440 registered"
-      ],
-      "time": [
-        15.0,
-        "15 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "#BuildHybridAI 2026",
-    "urgent_flagged_at": "2026-11-27T15:57:03+00:00",
-    "url": "https://firebasehybridaihackathon.devpost.com/"
   },
   "devpost:31873": {
     "deadline": "2027-02-01T00:00:00-05:00",
@@ -3242,6 +3184,7 @@
     },
     "status": "digested",
     "title": "Evergreen International Monthly Hackathon",
+    "urgent_flagged_at": "2026-12-31T13:45:25+00:00",
     "url": "https://evgint.com/hackathon"
   },
   "hacklist:a648d69e-bb09-4378-aea9-fe2d479a0587": {
@@ -3496,6 +3439,7 @@
     },
     "status": "digested",
     "title": "Winter Data Science Hackathon",
+    "urgent_flagged_at": "2026-12-31T13:45:25+00:00",
     "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499"
   },
   "hacklist:d152cc80-24eb-47b0-a559-0825a056e5a7": {
