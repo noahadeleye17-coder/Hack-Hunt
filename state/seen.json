@@ -399,35 +399,6 @@
     "urgent_flagged_at": "2026-12-02T00:52:47+00:00",
     "url": "https://kiroween.devpost.com/"
   },
-  "devpost:31733": {
-    "deadline": "2026-11-30T23:45:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-12-01",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 20.0,
-    "score_breakdown": {
-      "interests": [
-        0.0,
-        "no interest match"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "49 registered"
-      ],
-      "time": [
-        15.0,
-        "16 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app",
-    "urgent_flagged_at": "2026-11-28T14:52:29+00:00",
-    "url": "https://305veteransnov2026.devpost.com/"
-  },
   "devpost:31734": {
     "deadline": "2026-12-31T23:45:00-05:00",
     "digested_at": "2026-12-02T00:52:47+00:00",
@@ -797,35 +768,6 @@
     "status": "digested",
     "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
     "url": "https://phystech2027.devpost.com/"
-  },
-  "devpost:31993": {
-    "deadline": "2026-11-30T23:45:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-12-01",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 20.0,
-    "score_breakdown": {
-      "interests": [
-        0.0,
-        "no interest match"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "64 registered"
-      ],
-      "time": [
-        15.0,
-        "16 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "IdeaLab Hacks",
-    "urgent_flagged_at": "2026-11-28T14:52:29+00:00",
-    "url": "https://idealab-hacks.devpost.com/"
   },
   "devpost:31994": {
     "deadline": "2026-12-10T23:45:00-05:00",
@@ -1285,35 +1227,6 @@
     "title": "Hackstead: Winterfest",
     "urgent_flagged_at": "2026-12-17T12:12:29+00:00",
     "url": "https://hackstead.devpost.com/"
-  },
-  "devpost:32215": {
-    "deadline": "2026-11-30T23:45:00-05:00",
-    "digested_at": "2026-11-23T17:01:43+00:00",
-    "end_date": "2026-12-01",
-    "first_seen": "2026-11-23T17:01:43+00:00",
-    "score": 36.2,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        6.2,
-        "$35 prize"
-      ],
-      "registrations": [
-        5.0,
-        "16 registered"
-      ],
-      "time": [
-        15.0,
-        "8 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Acodemic X KeebsforWater Global SDG Hackathon",
-    "urgent_flagged_at": "2026-11-28T14:52:29+00:00",
-    "url": "https://hackathon-draft-32215.devpost.com/"
   },
   "devpost:32218": {
     "deadline": "2026-12-20T02:45:00-05:00",
@@ -3384,6 +3297,34 @@
     "status": "digested",
     "title": "2026 Bittensor Global Hackathon",
     "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
+  },
+  "hacklist:c8d1269a-4ccb-4762-a3ba-a57595a52be5": {
+    "deadline": null,
+    "digested_at": "2027-01-01T14:18:56+00:00",
+    "end_date": "2027-01-06",
+    "first_seen": "2027-01-01T14:18:56+00:00",
+    "score": 28.0,
+    "score_breakdown": {
+      "interests": [
+        0.0,
+        "no interest match"
+      ],
+      "prize": [
+        20.0,
+        "$100,000 prize"
+      ],
+      "registrations": [
+        0.0,
+        ""
+      ],
+      "time": [
+        8.0,
+        "5 days left"
+      ]
+    },
+    "status": "digested",
+    "title": "X Layer Post-Quantum Ecosystem Hackathon",
+    "url": "https://forms.gle/gqpuhsQB2zLU67A39"
   },
   "hacklist:caccb9c8-c1bd-4e79-a976-923fab4300b9": {
     "deadline": null,
