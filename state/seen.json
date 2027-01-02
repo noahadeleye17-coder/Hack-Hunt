@@ -494,35 +494,6 @@
     "urgent_flagged_at": "2026-12-23T12:57:11+00:00",
     "url": "https://genhacks-open.devpost.com/"
   },
-  "devpost:31794": {
-    "deadline": "2026-12-01T20:00:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-12-02",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 39.2,
-    "score_breakdown": {
-      "interests": [
-        10.0,
-        "matches Africa/social impact"
-      ],
-      "prize": [
-        9.2,
-        "$200 prize"
-      ],
-      "registrations": [
-        5.0,
-        "118 registered"
-      ],
-      "time": [
-        15.0,
-        "17 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "Code for Change",
-    "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
-    "url": "https://code-for-change-global.devpost.com/"
-  },
   "devpost:31797": {
     "deadline": "2026-12-10T17:00:00-05:00",
     "digested_at": "2026-11-16T08:10:08+00:00",
@@ -653,35 +624,6 @@
     "status": "digested",
     "title": "HACKRISE'26",
     "url": "https://hackrise-26.devpost.com/"
-  },
-  "devpost:31960": {
-    "deadline": "2026-12-02T02:45:00-05:00",
-    "digested_at": "2026-11-15T19:14:25+00:00",
-    "end_date": "2026-12-02",
-    "first_seen": "2026-11-15T19:14:25+00:00",
-    "score": 40.0,
-    "score_breakdown": {
-      "interests": [
-        20.0,
-        "matches AI/agents, Africa/social impact"
-      ],
-      "prize": [
-        0.0,
-        "no cash prize"
-      ],
-      "registrations": [
-        5.0,
-        "148 registered"
-      ],
-      "time": [
-        15.0,
-        "17 days left"
-      ]
-    },
-    "status": "digested",
-    "title": "ML Empowerment Build Challenge 4.0",
-    "urgent_flagged_at": "2026-11-29T14:51:57+00:00",
-    "url": "https://ml-build-challenge-4.devpost.com/"
   },
   "devpost:31972": {
     "deadline": "2026-12-07T17:00:00-05:00",
@@ -1815,6 +1757,7 @@
     },
     "status": "digested",
     "title": "Google – Agent Harness on Physical-Engineering's Last Exam",
+    "urgent_flagged_at": "2027-01-02T12:52:50+00:00",
     "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
   },
   "hacklist:0537a42c-c487-4237-8390-4c1cdcd0d226": {
@@ -3580,6 +3523,7 @@
     },
     "status": "digested",
     "title": "Pi Next Hackathon",
+    "urgent_flagged_at": "2027-01-02T12:52:50+00:00",
     "url": "https://minepi.com/pi-next/"
   },
   "hacklist:df479a05-e738-4ce5-b9db-2d17ed088bd8": {
